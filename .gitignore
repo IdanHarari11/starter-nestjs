@@ -389,5 +389,5 @@ Temporary Items
 
 =======
 # Local
-.env
 dist
+config.bat
